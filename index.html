@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de Cuentos Infantiles</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Generador de Cuentos Infantiles</h1>
+      <form id="storyForm">
+        <div class="form-group">
+          <label for="age">Edad del público objetivo:</label>
+          <input type="number" id="age" name="age" min="1" max="12" required />
+        </div>
+        <div class="form-group">
+          <label for="theme">Temática/Ambientación:</label>
+          <input type="text" id="theme" name="theme" required />
+        </div>
+        <div class="form-group">
+          <label for="values">Valores a resaltar:</label>
+          <input type="text" id="values" name="values" required />
+        </div>
+        <div class="form-group">
+          <label for="protagonist">Nombre del protagonista (opcional):</label>
+          <input type="text" id="protagonist" name="protagonist" />
+        </div>
+        <div class="form-group">
+          <label for="role">Rol del protagonista (opcional):</label>
+          <input type="text" id="role" name="role" />
+        </div>
+        <button type="submit">Generar Cuento</button>
+      </form>
+      <div id="storyContainer" class="hidden">
+        <h2>Tu Cuento:</h2>
+        <div id="story"></div>
+        <div id="validation"></div>
+      </div>
+      <div id="loading" class="hidden">
+        <p>Generando tu cuento...</p>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
